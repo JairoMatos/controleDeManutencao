@@ -1,0 +1,25 @@
+{
+  "name": "controledemanutencao",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JairoMatos/controleDeManutencao.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JairoMatos/controleDeManutencao/issues"
+  },
+  "homepage": "https://github.com/JairoMatos/controleDeManutencao#readme",
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
